@@ -1,0 +1,46 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+/ios/
+*.a
+*.apk
+*.aab
+*.ipa
+*.apack
+*.gen.h
+*.pck
+*.pck.recovery
+*.pck.backup
+*.zip
+*.x86_64
+*.x86
+*.arm64
+*.armv7
+
+# Mono/C# ignores
+.mono/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svnpvt
+.sconsign.dblite
+
+# Import cache
+.import/
+
+# Export presets
+export_presets.cfg
+
+# Crash logs
+godot_stdout.txt
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
