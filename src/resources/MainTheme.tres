@@ -1,0 +1,13 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://bxx0c374g3d45"]
+
+[ext_resource type="FontFile" uid="uid://cdiwgas8f4wea" path="res://assets/fonts/Montserrat-VariableFont_wght.ttf" id="1_p3di8"]
+
+[sub_resource type="FontVariation" id="FontVariation_1x8bq"]
+base_font = ExtResource("1_p3di8")
+variation_opentype = {
+2003265652: 500
+}
+
+[resource]
+default_font = SubResource("FontVariation_1x8bq")
+default_font_size = 20
